@@ -11,6 +11,8 @@ def orm_to_user(user: UserOrm) -> UserData:
     
         money=user.money,
 
+        is_subscribed=user.is_subscribed,
+
         is_banned=user.is_banned,
         ban_reason=user.ban_reason,
         banned_until=user.banned_until,
