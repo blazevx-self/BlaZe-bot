@@ -4,9 +4,6 @@ from datetime import datetime
 from app.types.entities.user import UserData
 from app.types.entities.ghoul import GhoulData
 
-#from app.database.models.user import UserOrm
-#from app.database.models.ghoul import GhoulOrm
-
 from typing import Any
 
 @dataclass
