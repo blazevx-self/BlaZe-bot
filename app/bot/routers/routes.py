@@ -9,7 +9,7 @@ from app.bot.routers.common import (
     birthday,
 )
 
-from app.bot.routers.system import error, catch_all, unknown_commands
+from app.bot.routers.system import error, catch_all
 
 from app.bot.routers.game import quiz, wordle, lottery
 from app.bot.routers.tops import top_bal, top_click, top_kagune, top_coffee
@@ -93,9 +93,6 @@ all_routers = (
     captcha_enabled.router,
 
     error.router,
-
-    unknown_commands.router,
-
     catch_all.router,
 )
 
